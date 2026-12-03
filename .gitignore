@@ -1,0 +1,11 @@
+.idea
+target
+*.iml
+*.class
+*.jar
+.env
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+data/*
+!data/README.md
